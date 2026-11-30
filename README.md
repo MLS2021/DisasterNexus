@@ -2,6 +2,10 @@
 
 **DisasterNexus: Bridging Multimodal Semantics and High-Resolution Bitemporal Representations for Unified Disaster Understanding**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35582-b31b1b.svg)](https://arxiv.org/abs/2611.35582)
+
+- **Paper (arXiv)**: https://arxiv.org/abs/2611.35582
+
 DisasterNexus is a unified multimodal framework for bitemporal disaster interpretation across pre- and post-event optical and SAR imagery. A single checkpoint jointly handles nine DisasterM3 tasks:
 
 - **Recognition & Reasoning**: Disaster Scene Recognition (DSR), Disaster Type Recognition (DTR), Disaster-Bearing Body Recognition (BBR), Building Damage Counting (BDC), Road Damage Estimation (DRE), Object Relational Reasoning (ORR)
@@ -75,4 +79,17 @@ python scripts/infer.py \
   --post-image path/to/post.png \
   --modality optical \
   --prompt "Segment the damaged buildings in the post-event image."
+```
+
+## Citation
+
+If you find DisasterNexus useful in your research, please cite:
+
+```bibtex
+@article{luo2026disasternexus,
+  title={DisasterNexus: Bridging Multimodal Semantics and High-Resolution Bitemporal Representations for Unified Disaster Understanding},
+  author={Luo, Zheng and Shao, Zhenfeng and Shu, Hong and Hui, Bingwei and Liu, Bo},
+  journal={arXiv preprint arXiv:2611.35582},
+  year={2026}
+}
 ```
